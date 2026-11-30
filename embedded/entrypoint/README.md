@@ -7,10 +7,11 @@ It acts as an interface between physical laundry operations and the central back
 The device communicates with the backend over Wi-Fi, enabling centralized tag management, event logging, and real-time updates to the laundry management dashboard.
 
 ## Features
-TODO: Decide required features
+TODO: Decide required features we are using RFID instead of fingerprint !!!
 ## Project Structure
 TODO: Decide project structure
 
+we are using RFID instead of fingerprint !!!
 ## Getting Started
 
 ### 1. Clone the Repository
